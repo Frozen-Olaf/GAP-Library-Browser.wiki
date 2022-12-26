@@ -12,12 +12,13 @@
 This browser supports search suggestions based on your input so that you don't need to type in long names from GAP!
 You can use either keyboard or mouse cursor to navigate through the suggestions and to confirm one suggestion by a mouse click or pressing the **Enter** key.
 You can also press the **Esc** key to close the suggestions!
+
 <img width="887" alt="Screenshot 2022-12-26 at 17 24 00" src="https://user-images.githubusercontent.com/114816107/209571429-91b732f2-2476-49f4-8035-067145be2a8d.png">
 
 
 ### Open a file from the browser
 <img width="1024" alt="Screenshot 2022-12-26 at 12 02 52" src="https://user-images.githubusercontent.com/114816107/209546824-363fac43-f1fe-4b1b-957e-dc32c2c8ba6d.png">
-Here in the search result page for searching the GAP operation ***Order***, in the table column 'File Path', the path of the file in which the GAP method is installed is displayed.
+Here in the search result page for searching the GAP operation **_Order_***, in the table column 'File Path', the path of the file in which the GAP method is installed is displayed.
   * While pressing **Shift**, mouse-clicking the content, the browser will open the directory where the file resides in your file system, with the file being highlighted.
   * While pressing **Ctrl**, mouse-clicking the content, the browser will open the file directly.
 
@@ -35,7 +36,7 @@ the last element of the output list is the GAP root path, or simply,
 
 
 ### Sorting the table
-You can sort the table by clicking column header, the upper or lower triangle on the column header represents if the table is in ascending or descending natural order respectively. The images are examples of sorting the table of the GAP operation **Order** by method rank value.
+You can sort the table by clicking column header, the upper or lower triangle on the column header represents if the table is in ascending or descending natural order respectively. The images are examples of sorting the table of the GAP operation **_Order_** by method rank value.
 <img width="998" alt="Screenshot 2022-12-26 at 17 10 38" src="https://user-images.githubusercontent.com/114816107/209570583-9f78cdf9-9383-4335-8398-de3bad9db118.png">
 <img width="998" alt="Screenshot 2022-12-26 at 17 10 22" src="https://user-images.githubusercontent.com/114816107/209570585-8666515b-3596-499b-b346-35fd5d66f3b8.png">
 
@@ -48,5 +49,5 @@ You can click the 'Hide Trivials' checkbox to filter out all less interesting me
   - system mutable setters
   - default methods that do nothing, derived automatically from method installation.
 
-Below is an example of filtering the table derived from searching the GAP operation ***Order*** to get entries containing matrix.
+Below is an example of filtering the table derived from searching the GAP operation **_Order_** to get entries containing matrix.
 <img width="912" alt="Screenshot 2022-12-26 at 19 38 32" src="https://user-images.githubusercontent.com/114816107/209578987-28c5c8d7-3c9a-4a35-a6e2-2848fed1578c.png">
