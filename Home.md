@@ -19,8 +19,8 @@ You can also press the **Esc** key to close the suggestions!
 ### Open a file from the browser
 <img width="1024" alt="Screenshot 2022-12-26 at 12 02 52" src="https://user-images.githubusercontent.com/114816107/209546824-363fac43-f1fe-4b1b-957e-dc32c2c8ba6d.png">
 Here in the search result page for searching the GAP operation **_Order_**, in the table column 'File Path', the path of the file in which the GAP method is installed is displayed.
-- While pressing **Shift**, mouse-clicking the content, the browser will open the directory where the file resides in your file system, with the file being highlighted.
-- While pressing **Ctrl**, mouse-clicking the content, the browser will open the file directly.
+* While pressing **Shift**, mouse-clicking the content, the browser will open the directory where the file resides in your file system, with the file being highlighted.
+* While pressing **Ctrl**, mouse-clicking the content, the browser will open the file directly.
 
 #### Note:
 For opening the file directly, if in your OS the text editor is not previously specified for GAP file with extensions '.g', '.gi' or '.gd', then the following error message will show up:
@@ -30,11 +30,11 @@ To solve this issue, one option is to open the directory of the file by clicking
 
 #### Note:
 In the table, many file paths are of canonical form: './path/to/file'. In such cases, '.' represents the root path of the GAP system in your computer. For file paths not of this form, it means that the files behind these paths reside elsewhere from the GAP system, however, this will not affect opening the file from the browser. The GAP root path can be checked in a running GAP session via the command:
-> GAPInfo.RootPaths;
+`GAPInfo.RootPaths;`
 
 the last element of the output list is the GAP root path, or simply
 
-> GAPInfo.RootPaths[3];
+`GAPInfo.RootPaths[3];`
 
 
 ### Sorting the table
