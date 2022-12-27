@@ -7,7 +7,7 @@
   * Filter the table from a search result to focus on certain content
     - Hide trivial GAP methods
 
-
+***
 ### Search input suggestions
 This browser supports search suggestions based on your input so that you don't need to type in long names from GAP!
 You can use either keyboard or mouse cursor to navigate through the suggestions and to confirm one suggestion by a mouse click or pressing the `Enter` key.
@@ -15,7 +15,7 @@ You can also press the `Esc` key to close the suggestions!
 
 <img width="887" alt="Screenshot 2022-12-26 at 17 24 00" src="https://user-images.githubusercontent.com/114816107/209571429-91b732f2-2476-49f4-8035-067145be2a8d.png">
 
-
+***
 ### Open a file from the browser
 <img width="1024" alt="Screenshot 2022-12-26 at 12 02 52" src="https://user-images.githubusercontent.com/114816107/209546824-363fac43-f1fe-4b1b-957e-dc32c2c8ba6d.png">
 Here in the search result page for searching the GAP operation **_Order_**, in the table column 'File Path', the path of the file in which the GAP method is installed is displayed.
@@ -30,22 +30,20 @@ For opening the file directly, if in your OS the text editor is not previously s
 To solve this issue, one option is to open the directory of the file by clicking the file path while pressing `Shift`, then from there open the file manually and specify the default text editor for it. Now if you use the browser to open the same kind of files, the browser will open the file via the text editor that you specified!
 
 #### Note:
-In the table, many file paths are of canonical form: `./path/to/file`. In such cases, `.
-***
-` represents the root path of the GAP system in your computer. For file paths not of this form, it means that the files behind these paths reside elsewhere from the GAP system, however, this will not affect opening the file from the browser. The GAP root path can be checked in a running GAP session via the command: 
+In the table, many file paths are of canonical form: `./path/to/file`. In such cases, `.` represents the root path of the GAP system in your computer. For file paths not of this form, it means that the files behind these paths reside elsewhere from the GAP system, however, this will not affect opening the file from the browser. The GAP root path can be checked in a running GAP session via the command: 
 
 `GAPInfo.RootPaths;` the last element of the output is the GAP root path.
 
 or simply, 
 `GAPInfo.RootPaths[3];`
 
-
+***
 ### Sorting the table
 You can sort the table by clicking column header, the upper or lower triangle on the column header represents if the table is in ascending or descending natural order respectively. The images are examples of sorting the table of the GAP operation **_Order_** by method rank value.
 <img width="998" alt="Screenshot 2022-12-26 at 17 10 38" src="https://user-images.githubusercontent.com/114816107/209570583-9f78cdf9-9383-4335-8398-de3bad9db118.png">
 <img width="998" alt="Screenshot 2022-12-26 at 17 10 22" src="https://user-images.githubusercontent.com/114816107/209570585-8666515b-3596-499b-b346-35fd5d66f3b8.png">
 
-
+***
 ### Filter the table
 You can filter the table by putting text pattern into the 'Table filtering' box to filter out all the un-matching methods in the table, keeping the matching ones. This filtering is applied to all the content of the table, in other words, you can filter by method name, method argument, rank value, source code file path, and the line number range in the source code file.
 
@@ -56,6 +54,3 @@ You can click the 'Hide Trivials' checkbox to filter out all less interesting me
 
 Below is an example of filtering the table derived from searching the GAP operation **_Order_** to get entries containing matrix.
 <img width="912" alt="Screenshot 2022-12-26 at 19 38 32" src="https://user-images.githubusercontent.com/114816107/209578987-28c5c8d7-3c9a-4a35-a6e2-2848fed1578c.png">
-
-***
-> 
