@@ -6,14 +6,15 @@
   * Sorting the table from a search result
   * Filter the table from a search result to focus on certain content
     - Hide trivial GAP methods
+  * View full text for (very) long text content
 
 ***
 ### Search input suggestions
-This browser supports search suggestions based on your input so that you don't need to type in long names from GAP!
-You can use either keyboard or mouse cursor to navigate through the suggestions and to confirm one suggestion by a mouse click or pressing the `Enter` key.
-You can also press the `Esc` key to close the suggestions!
+This browser supports search suggestions based on your input so that you don't need to type in long names from GAP! The search input suggestions list is scrollable, and the first five items (at most) on the list are from your search histories, if there was any.
 
-<img width="887" alt="Screenshot 2022-12-26 at 17 24 00" src="https://user-images.githubusercontent.com/114816107/209571429-91b732f2-2476-49f4-8035-067145be2a8d.png">
+You can use either keyboard or mouse cursor to navigate through the suggestions and to confirm one suggestion by a mouse click or pressing the `Enter` key. You can press the `Esc` key to close the suggestions!
+
+<img width="800" alt="Screenshot 2022-12-28 at 23 55 23" src="https://user-images.githubusercontent.com/114816107/209886488-4a7c4900-7298-4cef-abe2-ed4f4821d46f.png">
 
 ***
 ### Open a file from the browser
@@ -54,3 +55,13 @@ You can click the 'Hide Trivials' checkbox to filter out all less interesting me
 
 Below is an example of filtering the table derived from searching the GAP operation **_Order_** to get entries containing matrix.
 <img width="912" alt="Screenshot 2022-12-26 at 19 38 32" src="https://user-images.githubusercontent.com/114816107/209578987-28c5c8d7-3c9a-4a35-a6e2-2848fed1578c.png">
+
+***
+### View full text for very long text content
+For very long texts, view them using the resizable and scrollable full text displayer at the bottom of any search result page. Simply click on an entry of your interest in the table, the full content of it is showed at the displayer!
+<img width="912" alt="Screenshot 2022-12-28 at 23 37 46" src="https://user-images.githubusercontent.com/114816107/209885132-1ba79543-edd4-4219-a9cc-103a5c58b7f2.png">
+
+An alternative way for viewing less longer content, is to hover your cursor over the entry of your interest in the table for a 'tip' full text 
+to be displayed. However, note that this is not ideal for very long text, as the tip could go beyond your screen display!
+
+<img width="800" alt="Screenshot 2022-12-28 at 23 49 34" src="https://user-images.githubusercontent.com/114816107/209886171-e4f9bdee-db00-4296-8d60-241836968b6a.png">
