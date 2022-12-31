@@ -58,10 +58,20 @@ Below is an example of filtering the table derived from searching the GAP operat
 
 ***
 ### View full text for very long text content
-For very long texts, view them using the resizable and scrollable full text displayer at the bottom of any search result page. Simply click on an entry of your interest in the table, the full content of it is showed at the displayer!
+For very long texts, view them using the resizable and scrollable full text displayer at the bottom of any search result page. Simply click on an entry of your interest in the table, the full content of it will be displayed at the bottom!
+
+Note: The full text displayer adapts to the size of the window of the browser. So in any case of resizing the window, the displayer will adjust the text displayed so that its area is filled.
+
 <img width="912" alt="Screenshot 2022-12-28 at 23 37 46" src="https://user-images.githubusercontent.com/114816107/209885132-1ba79543-edd4-4219-a9cc-103a5c58b7f2.png">
 
 An alternative way for viewing less longer content, is to hover your cursor over the entry of your interest in the table for a 'tip' full text 
-to be displayed. However, note that this is not ideal for very long text, as the tip could go beyond your screen display!
+to be displayed. However, note that this is not ideal for a very long text, as the tip could go beyond your screen display!
 
 <img width="800" alt="Screenshot 2022-12-28 at 23 49 34" src="https://user-images.githubusercontent.com/114816107/209886171-e4f9bdee-db00-4296-8d60-241836968b6a.png">
+
+\
+Another potentially helpful way is to expand a column in a table by dragging your cursor on the boundaries of the column header!
+
+<img width="800" alt="Screenshot 2022-12-31 at 01 22 36" src="https://user-images.githubusercontent.com/114816107/210120994-ae929c72-412f-43c3-a80d-e8e282c370cf.png">
+
+
