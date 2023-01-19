@@ -5,7 +5,7 @@
 ###  3. search GAP methods by a combination of method name and specified filters of arguments applicable to that method.
   
 #### Note:
-By `altogether` in type 2, I mean the union set of all filters of all the arguments of a method.
+By `altogether` in type 2, I mean the union set of all the filters of each argument of a method.
 
 ***
 
