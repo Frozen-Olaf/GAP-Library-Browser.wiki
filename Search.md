@@ -81,6 +81,7 @@ For instance, to specify only the filters of the method to search, and ignore th
 This is similar to searching by a number of filters, but in this case of searching method, the user can specify the requirement for the arguments in more details (e.g., argument number, argument order, etc.)! Take the following as an example:
 > ...([arg1_filter1, ...], [arg2_filter1, ...], ...)
 
+***
 ### Empty Argument Symbol: \void
 To search for methods that take no arguments, there are two ways:
   1. When searching filter, enter as in the search input:
