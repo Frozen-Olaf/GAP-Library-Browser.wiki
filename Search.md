@@ -79,4 +79,6 @@ To search for methods that take no arguments, there are two ways:
   1. When searching filter, enter as in the search input:
 > \void
   2. When searching method, enter
+> ~method_name(\void)
+     or
 > method_name(\void)
