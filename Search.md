@@ -1,14 +1,25 @@
 # Search:
 ## The search that can be performed in the browser generally consists of the following three types:
-### 1. search a GAP operation by name, returns all the methods under that operation.
+###  1. search a GAP operation by name, returns all the methods under that operation.
 ###  2. search a number of GAP filters, returns the methods whose arguments ***altogether*** are under the specified filters.
 ###  3. search GAP methods by a combination of method name and specified filters of arguments applicable to that method.
   
 #### Note:
 By `altogether` in type 2, I mean the union set of all filters of all the arguments of a method.
+
 ***
+
 ### Searching Method (type 3)
-Now, more specifically on type 3, the search input should be of the following formats:
+
+#### Graphical User Interface:
+In the top main search bar, type in the `method_name` or `~method_name` that you would like to search (`~` indicates that the results should be of the name containing the input pattern, not starting with it. See more down below in the standard search input format section). You can then specify the filters applicable to a particular argument of the methods at the corresponding location. Tick the `Superset` check box if at this particular argument you are searching for methods that have a superset of applicable filters to your input.
+
+#### Note: The search input should not have any empty column at an argument between the other arguments you are searching for. For example, if you would like to search for methods that have a certain set of filters for argument 1, 3 and 5, it is expected that the columns for argument 2, 4 are NOT left empty, and should have `...` in the input or tick the `Superset` check box. However, column for argument 6 can be left empty since it is completely outside the scope of search interest.
+
+<img width="912" alt="Screenshot 2023-01-19 at 21 26 21" src="https://user-images.githubusercontent.com/114816107/213565626-1049249b-b9b4-4deb-9bcc-12ced52ceb70.png">
+
+#### Standard Input Format
+This is for the case where you only want to use the top main search bar to enter all the input, or when you are performing a search elsewhere than the home page.
 
 #### If you only want to search for methods under certain filters and by certain method name pattern:
 > method_name(filter1, filter2, filter3, ...)
@@ -70,15 +81,9 @@ For instance, to specify only the filters of the method to search, and ignore th
 This is similar to searching by a number of filters, but in this case of searching method, the user can specify the requirement for the arguments in more details (e.g., argument number, argument order, etc.)! Take the following as an example:
 > ...([arg1_filter1, ...], [arg2_filter1, ...], ...)
 
-------------------------------------------------------------------------------------------------------------------------------
-#### Warning:
-The following functionality is ***deprecated*** in version 0.2.0 and all upcoming versions, due to the switch from searching by only GAP categories to now by GAP filters.
-
-##### Empty Argument Symbol: \void
+### Empty Argument Symbol: \void
 To search for methods that take no arguments, there are two ways:
   1. When searching filter, enter as in the search input:
 > \void
-  2. When searching method, enter
-> ~method_name(\void)
-     or
-> method_name(\void)
+  2. When searching method, with `~` optional, enter
+> [~]method_name(\void)
