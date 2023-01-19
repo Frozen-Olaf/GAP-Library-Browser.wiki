@@ -88,6 +88,7 @@ to be displayed. However, note that this is not ideal for a very long text, as t
 
 <img width="800" alt="Screenshot 2023-01-19 at 22 31 16" src="https://user-images.githubusercontent.com/114816107/213576963-f1b083f2-fdd7-4994-afd8-ece917a13766.png">
 
+\
 Another potentially helpful way is to expand a column in a table by dragging your cursor on the boundaries of the column header!
 
 <img width="912" alt="Screenshot 2023-01-19 at 22 32 31" src="https://user-images.githubusercontent.com/114816107/213577385-bae16831-661a-4a4e-a0cd-b5cb81ecbddc.png">
