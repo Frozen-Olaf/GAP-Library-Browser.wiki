@@ -53,14 +53,11 @@ or simply,
 ### Runtime light/dark theme switch
 You can switch to dark or light theme anytime you want! Below are some examples for comparison.
 
-<img width="600" alt="Screenshot 2023-01-19 at 22 36 36" src="https://user-images.githubusercontent.com/114816107/213577984-3c13ccc4-f46b-40e4-beba-0522e927fd5f.png">
-<img width="600" alt="Screenshot 2023-01-19 at 22 42 40" src="https://user-images.githubusercontent.com/114816107/213578851-173fa46a-36cc-42d3-87d5-4b99a8fb75f7.png">
+<img width="600" alt="Screenshot 2023-01-19 at 22 36 36" src="https://user-images.githubusercontent.com/114816107/213577984-3c13ccc4-f46b-40e4-beba-0522e927fd5f.png"> <img width="600" alt="Screenshot 2023-01-19 at 22 42 40" src="https://user-images.githubusercontent.com/114816107/213578851-173fa46a-36cc-42d3-87d5-4b99a8fb75f7.png">
 
-<img width="600" alt="Screenshot 2023-01-19 at 22 43 36" src="https://user-images.githubusercontent.com/114816107/213578935-6b3eac68-81a1-4c0c-9056-8dc457b71cd3.png">
-<img width="600" alt="Screenshot 2023-01-19 at 22 44 00" src="https://user-images.githubusercontent.com/114816107/213578932-54182f29-cf6a-4a7d-90e0-498777cdc7d6.png">
+<img width="600" alt="Screenshot 2023-01-19 at 22 43 36" src="https://user-images.githubusercontent.com/114816107/213578935-6b3eac68-81a1-4c0c-9056-8dc457b71cd3.png"> <img width="600" alt="Screenshot 2023-01-19 at 22 44 00" src="https://user-images.githubusercontent.com/114816107/213578932-54182f29-cf6a-4a7d-90e0-498777cdc7d6.png">
 
-<img width="600" alt="Screenshot 2023-01-19 at 22 37 10" src="https://user-images.githubusercontent.com/114816107/213578269-69276ab7-54eb-413a-b5fd-7a30a61d0fcb.png">
-<img width="600" alt="Screenshot 2023-01-19 at 22 37 40" src="https://user-images.githubusercontent.com/114816107/213578964-8f836d55-f8f4-4238-a4c7-56b58dee2dd0.png">
+<img width="600" alt="Screenshot 2023-01-19 at 22 37 10" src="https://user-images.githubusercontent.com/114816107/213578269-69276ab7-54eb-413a-b5fd-7a30a61d0fcb.png"> <img width="600" alt="Screenshot 2023-01-19 at 22 37 40" src="https://user-images.githubusercontent.com/114816107/213578964-8f836d55-f8f4-4238-a4c7-56b58dee2dd0.png">
 
 ***
 ### Sorting the table
