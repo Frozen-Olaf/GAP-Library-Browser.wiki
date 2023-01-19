@@ -21,6 +21,7 @@ You can use either keyboard or mouse cursor to navigate through the suggestions 
 
 #### Search histories
 Search histories are preserved every time a valid search result is returned in a new page. When user is entering input to search, any relevant search history is displayed at the top of the search suggestion list in colour purple, up to 5 history entries.
+
 <img width="800" alt="Screenshot 2023-01-19 at 22 57 10" src="https://user-images.githubusercontent.com/114816107/213580742-e9621e29-adb3-4ea6-b6bf-e20241bb83d5.png">
 
 ***
