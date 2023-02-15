@@ -28,7 +28,7 @@ The presence of `~` symbol (optional) indicates that the results should have the
 In the top search bar, type in the `(~)method_name`, and then you can specify the filters for a particular argument of the method in the corresponding column. Tick the `Superset` check box if you are searching for methods that have a superset of filters applicable.
 
 #### Note:
-The search input should not have jump in argument, in other words, there shouldn't be any empty column in between filled columns.
+The search input should not have jump in argument, in other words, there shouldn't be any empty column in between filled columns.<br/>
 For example, if you would like to search for methods that have certain filters applicable to argument 1 and 4, then it is expected that the columns 2 and 3 are NOT left empty (i.e., should have `...` in the input or the `Superset` check box ticked). However, columns after 4 can be left empty.
 
 
