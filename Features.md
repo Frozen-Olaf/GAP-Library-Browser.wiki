@@ -2,13 +2,13 @@
 ## Here I will explain some 'hidden' functionalities of the GAP Library Browser, and how to use them :).
 
 ### These functionalities are:
-#### 1. [Search input suggestion](https://github.com/Frozen-Olaf/GAP-Library-Browser/wiki#search-input-suggestion)
-   - [Search histories](https://github.com/Frozen-Olaf/GAP-Library-Browser/wiki#search-histories)
-#### 2. [Viewing long text](https://github.com/Frozen-Olaf/GAP-Library-Browser/wiki#viewing-long-text)
-#### 3. [Viewing a file](https://github.com/Frozen-Olaf/GAP-Library-Browser/wiki#viewing-a-file)
-#### 4. [Runtime light/dark theme switch](https://github.com/Frozen-Olaf/GAP-Library-Browser/wiki#runtime-lightdark-theme-switch)
-#### 5. [Sorting search result](https://github.com/Frozen-Olaf/GAP-Library-Browser/wiki/#sorting-search-result)
-#### 6. [Filtering search result](https://github.com/Frozen-Olaf/GAP-Library-Browser/wiki#filtering-search-result)
+#### 1. [Search input suggestion](https://github.com/Frozen-Olaf/GAP-Library-Browser/wiki/Features#search-input-suggestion)
+   - [Search histories](https://github.com/Frozen-Olaf/GAP-Library-Browser/wiki/Features#search-histories)
+#### 2. [Viewing long text](https://github.com/Frozen-Olaf/GAP-Library-Browser/wiki/Features#viewing-long-text)
+#### 3. [Viewing a file](https://github.com/Frozen-Olaf/GAP-Library-Browser/wiki/Features#viewing-a-file)
+#### 4. [Runtime light/dark theme switch](https://github.com/Frozen-Olaf/GAP-Library-Browser/wiki/Features#runtime-lightdark-theme-switch)
+#### 5. [Sorting search result](https://github.com/Frozen-Olaf/GAP-Library-Browser/wiki/Features#sorting-search-result)
+#### 6. [Filtering search result](https://github.com/Frozen-Olaf/GAP-Library-Browser/wiki/Features#filtering-search-result)
    - Hiding trivial GAP methods
 
 ***
