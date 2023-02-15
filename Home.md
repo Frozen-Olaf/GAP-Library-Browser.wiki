@@ -9,7 +9,7 @@
 #### 4. [Runtime light/dark theme switch](https://github.com/Frozen-Olaf/GAP-Library-Browser/wiki#runtime-lightdark-theme-switch)
 #### 5. [Sorting search result](https://github.com/Frozen-Olaf/GAP-Library-Browser/wiki/#sorting-search-result)
 #### 6. [Filtering search result](https://github.com/Frozen-Olaf/GAP-Library-Browser/wiki#filtering-search-result)
-   - Hide trivial GAP methods
+   - Hiding trivial GAP methods
 
 ***
 ### Search input suggestion
@@ -79,7 +79,7 @@ Light Theme                |  Dark Theme
 You can sort search result by clicking the table column header, the upper or lower triangle on the column header represents if the table is in ascending or descending natural order respectively.
 
 ***
-### Filter search result
+### Filtering search result
 You can filter search result by entering text into the box on top left to filter out all the non-matching methods in the table, retaining only the matching ones. This filtering is applied to every element of the table, in other words, you can filter by `method name`, `argument filter`, `rank value`, `source code file path`, and the `line number range` in the source code file.
 
 You can click the 'Hide Trivials' checkbox to filter out all less interesting methods:
