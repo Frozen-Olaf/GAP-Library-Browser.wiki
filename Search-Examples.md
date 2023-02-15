@@ -1,24 +1,29 @@
-For instance, when searching
+
+## Search Method (type 1)
+
+When searching
 > method_name{[arg1_filter1, arg1_filter2], [arg2_filter1, arg2_filter2], ...}
 
-it will return all the methods that match the name pattern, at least take two arguments, and at the same time, the first two arguments are of the filters exactly as specified by the user. Methods returned can take more than two arguments as long as the condition is met.
+the browser will return the methods that match the name pattern, take at least two arguments, and the first two arguments can apply the exact filters as specified.
 
-For instance, when searching
+<br/>
+
+When searching
 > method_name{[arg1_filter1, ...], [arg2_filter1, ...]}
 
-it will return all the methods that match the name pattern, take exactly two arguments, and at the same time, each of these two arguments is of a superset of the filters as specified by the user at that argument position.
-   
-  3. This also allows user to bypass arguments at certain positions of the method.
+the browser will return the methods that match the name pattern, take exactly two arguments, and each of these two arguments applies to a superset of the filters as specified in the corresponding location.
 
-For instance, to specify only the filters of the second argument of the method to search, and ignore the first argument and the third argument, one can do
-> method_name{[...], [arg2_filter1, arg2_filter2, arg2_filter3, ...], [...], ...}
+<br/>
 
-it will return all the methods that match the name pattern, take at least three arguments, and at the same time, the second argument is of a superset of the filters as specified by the user.
+To specify only the filters of the second argument of the method, and ignore the first argument and the third argument, one can do
+> method_name{[...], [arg2_filter1, arg2_filter2, arg2_filter3, ...], [...]}
 
-  4. This as well allows user to ignore method name for searching by entering `...` as the method name.
+the browser will return the methods that match the name pattern, take exactly three arguments, and the second argument applies to a superset of the filters as specified by the user.
 
-For instance, to specify only the filters of the method to search, and ignore the method name, one can do
+<br/>
+
+To specify only the filters of the method to search, and ignore the method name, one can do
 > ...{filter1, filter2, filter3, ...}
 
-This is similar to searching by a number of filters, but in this case of searching method, the user can specify the requirement for the arguments in more details (e.g., argument number, argument order, etc.)! Take the following as an example:
+This is similar to searching Filter (type 3), but in the case of searching Method (type 1), the user can specify the requirement for the method arguments in more details (e.g., argument number, argument order, etc.)! Take the following as an example:
 > ...{[arg1_filter1, ...], [arg2_filter1, ...], ...}
