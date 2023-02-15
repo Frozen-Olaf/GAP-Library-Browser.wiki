@@ -1,5 +1,4 @@
-# Search:
-## The search in the browser generally consists of the following three types:
+# The search in the browser generally consists of the following three types:
 ###  1. Method: search GAP methods by a combination of method name and GAP filters that are applicable to the arguments.
 ###  2. Operation: search a GAP operation by name, which returns all the methods under that operation.
 ###  3. Filter: search a number of GAP filters, which returns the methods, for each of which, the argument filters in union are equivalent to the input filters.
