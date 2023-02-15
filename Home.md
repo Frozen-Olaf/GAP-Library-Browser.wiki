@@ -2,17 +2,17 @@
 ## Here I will explain some 'hidden' functionalities of the GAP Library Browser, and how to use them :).
 
 ### These functionalities are:
-#### 1. [Search input suggestion](https://github.com/Frozen-Olaf/GAP-Library-Browser/wiki/Home/#search-input-suggestions)
-   - [Search histories](https://github.com/Frozen-Olaf/GAP-Library-Browser/wiki/Home/#search-histories)
-#### 2. [Viewing long text](https://github.com/Frozen-Olaf/GAP-Library-Browser/wiki/Home/#viewing-long-text)
-#### 3. [Viewing a file](https://github.com/Frozen-Olaf/GAP-Library-Browser/wiki/Home/#viewing-a-file)
-#### 4. [Runtime light/dark theme switch](https://github.com/Frozen-Olaf/GAP-Library-Browser/wiki/Home/#runtime-lightdark-theme-switch)
-#### 5. [Sorting search result](https://github.com/Frozen-Olaf/GAP-Library-Browser/wiki/Home/#sorting-search-result)
-#### 6. [Filtering search result](https://github.com/Frozen-Olaf/GAP-Library-Browser/wiki/Home/#filtering-search-result)
+#### 1. [Search input suggestion](https://github.com/Frozen-Olaf/GAP-Library-Browser/wiki#search-input-suggestions)
+   - [Search histories](https://github.com/Frozen-Olaf/GAP-Library-Browser/wiki#search-histories)
+#### 2. [Viewing long text](https://github.com/Frozen-Olaf/GAP-Library-Browser/wiki#viewing-long-text)
+#### 3. [Viewing a file](https://github.com/Frozen-Olaf/GAP-Library-Browser/wiki#viewing-a-file)
+#### 4. [Runtime light/dark theme switch](https://github.com/Frozen-Olaf/GAP-Library-Browser/wiki#runtime-lightdark-theme-switch)
+#### 5. [Sorting search result](https://github.com/Frozen-Olaf/GAP-Library-Browser/wiki/#sorting-search-result)
+#### 6. [Filtering search result](https://github.com/Frozen-Olaf/GAP-Library-Browser/wiki#filtering-search-result)
    - Hide trivial GAP methods
 
 ***
-### Search input suggestions
+### Search input suggestion
 This browser supports search suggestions based on your input so that you don't need to type in long names from GAP! The first five items (up most) on the suggestion list are from your previous searches, if any.
 
 You can use `Esc` key to close the suggestions.
