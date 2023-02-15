@@ -26,6 +26,7 @@ The browser preserves search history, and displays up to 5 entries.
 \
 <img width="800" alt="Screenshot 2023-01-19 at 22 57 10" src="https://user-images.githubusercontent.com/114816107/213580742-e9621e29-adb3-4ea6-b6bf-e20241bb83d5.png">
 
+
 ***
 ### Viewing long text
 For very long texts, view them using the full text displayer at the bottom of search result. Simply click on an entry, the full content of it will be displayed in the displayer.
