@@ -2,7 +2,7 @@
 ## Here I will explain some 'hidden' functionalities of the GAP Library Browser, and how to use them :).
 
 ### These functionalities are:
-#### 1. [Search input suggestion](https://github.com/Frozen-Olaf/GAP-Library-Browser/wiki#search-input-suggestions)
+#### 1. [Search input suggestion](https://github.com/Frozen-Olaf/GAP-Library-Browser/wiki#search-input-suggestion)
    - [Search histories](https://github.com/Frozen-Olaf/GAP-Library-Browser/wiki#search-histories)
 #### 2. [Viewing long text](https://github.com/Frozen-Olaf/GAP-Library-Browser/wiki#viewing-long-text)
 #### 3. [Viewing a file](https://github.com/Frozen-Olaf/GAP-Library-Browser/wiki#viewing-a-file)
