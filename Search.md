@@ -45,7 +45,7 @@ it will return all the methods whose arguments can apply these exact filters,
 whereas when searching:
 > IsExtLElement, IsExtRElement, IsMultiplicativeElement, IsMultiplicativeElementWithOne, ...
 
-it will return all the methods whose arguments **altogether** at least belong to these filters.
+it will return all the methods whose arguments **altogether** apply at least these filters.
 
 <br/>
 
