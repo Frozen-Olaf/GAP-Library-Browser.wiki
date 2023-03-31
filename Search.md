@@ -51,7 +51,8 @@ it will return all the methods whose arguments **altogether** apply at least the
 
 #### For searching Method (type 1):
   
-**1. Search for methods which take more arguments than the number specified, based on the imposed order (subset symbol required to be put at the end of the input).**
+**1. Search for methods which take more arguments than the number specified, based on the imposed order.
+In this case, subset symbol is required to be put at the end of the input.**
 > method_name{[arg1_filter1, arg1_filter2], [arg2_filter1, arg2_filter2], ...}
    
 **2. For each argument of the method, specify if the browser should search for methods that have a superset of filters applicable to this argument.**
