@@ -35,7 +35,7 @@ For example, if you would like to search for methods that have certain filters a
 ***
 
 ### Subset Symbol `...`
-If user enters `...` at the end of their input, then it indicates that the results should be a superset of what is expected from the input. This is only applicable when the user is searching Method or Filter (type 1 or 3).
+If user enters `...` as part of their input, then it indicates that the results should be a superset of what is expected from the input. This is only applicable when the user is searching Method or Filter (type 1 or 3).
 
 For example: 
 When searching the filters: 
@@ -51,7 +51,7 @@ it will return all the methods whose arguments **altogether** apply at least the
 
 #### For searching Method (type 1):
   
-**1. Search for methods which take more arguments than the number specified, based on the imposed order.**
+**1. Search for methods which take more arguments than the number specified, based on the imposed order (subset symbol required to be put at the end of the input).**
 > method_name{[arg1_filter1, arg1_filter2], [arg2_filter1, arg2_filter2], ...}
    
 **2. For each argument of the method, specify if the browser should search for methods that have a superset of filters applicable to this argument.**
